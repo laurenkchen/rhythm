@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhrrkpcisgos7"
-path="res://.godot/imported/frame_06.png-cefada11db9bb8e5f6f6847218b0b34a.ctex"
+uid="uid://bxopkfxnrepcc"
+path="res://.godot/imported/6.png-ba32d7ab3125e8cfd3fb49b2740a2d8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/assets/frames/frame_06.png"
-dest_files=["res://.godot/imported/frame_06.png-cefada11db9bb8e5f6f6847218b0b34a.ctex"]
+source_file="res://addons/assets/frames/6.png"
+dest_files=["res://.godot/imported/6.png-ba32d7ab3125e8cfd3fb49b2740a2d8f.ctex"]
 
 [params]
 

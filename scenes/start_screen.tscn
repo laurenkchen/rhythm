@@ -1,18 +1,18 @@
 [gd_scene load_steps=18 format=3 uid="uid://8egfvwxesh5"]
 
 [ext_resource type="Script" uid="uid://sxo4tdnkka8g" path="res://scenes/control.gd" id="1_tx5wa"]
-[ext_resource type="Texture2D" uid="uid://btuyaeyju0no5" path="res://addons/assets/frames/frame_00.png" id="2_bdg0b"]
-[ext_resource type="Texture2D" uid="uid://bgxp6us27jugb" path="res://addons/assets/frames/frame_01.png" id="3_xfy2r"]
-[ext_resource type="Texture2D" uid="uid://dwa5uh4k7oaoy" path="res://addons/assets/frames/frame_02.png" id="4_lt4el"]
-[ext_resource type="Texture2D" uid="uid://uc3xxunxfrdx" path="res://addons/assets/frames/frame_03.png" id="5_phykr"]
-[ext_resource type="Texture2D" uid="uid://y33orux4mtro" path="res://addons/assets/frames/frame_04.png" id="6_q3i3u"]
-[ext_resource type="Texture2D" uid="uid://3aotddnlojnc" path="res://addons/assets/frames/frame_05.png" id="7_2banv"]
-[ext_resource type="Texture2D" uid="uid://dhrrkpcisgos7" path="res://addons/assets/frames/frame_06.png" id="8_ytx0m"]
-[ext_resource type="Texture2D" uid="uid://ukuldkl5pid" path="res://addons/assets/frames/frame_07.png" id="9_a4px2"]
-[ext_resource type="Texture2D" uid="uid://cijeg108l3i5t" path="res://addons/assets/frames/frame_08.png" id="10_37qom"]
-[ext_resource type="Texture2D" uid="uid://cj6tbu5j5l20f" path="res://addons/assets/frames/frame_09.png" id="11_a7uje"]
-[ext_resource type="Texture2D" uid="uid://dwboch1uev7e2" path="res://addons/assets/frames/frame_10.png" id="12_8c457"]
-[ext_resource type="Texture2D" uid="uid://q1y22qpjk376" path="res://addons/assets/frames/frame_11.png" id="13_3opy0"]
+[ext_resource type="Texture2D" uid="uid://bwdu6e5oql0fi" path="res://addons/assets/frames/1.png" id="2_bdg0b"]
+[ext_resource type="Texture2D" uid="uid://bf73t4atlc322" path="res://addons/assets/frames/2.png" id="3_xfy2r"]
+[ext_resource type="Texture2D" uid="uid://bj5g4ph2u46gt" path="res://addons/assets/frames/3.png" id="4_lt4el"]
+[ext_resource type="Texture2D" uid="uid://clmnrumt8me48" path="res://addons/assets/frames/4.png" id="5_phykr"]
+[ext_resource type="Texture2D" uid="uid://bnqfls2sh186o" path="res://addons/assets/frames/5.png" id="6_q3i3u"]
+[ext_resource type="Texture2D" uid="uid://bxopkfxnrepcc" path="res://addons/assets/frames/6.png" id="7_2banv"]
+[ext_resource type="Texture2D" uid="uid://b7vxwtkvkfc01" path="res://addons/assets/frames/7.png" id="8_ytx0m"]
+[ext_resource type="Texture2D" uid="uid://pryn6wc7mgrb" path="res://addons/assets/frames/8.png" id="9_a4px2"]
+[ext_resource type="Texture2D" uid="uid://cs5i7tglbnp6e" path="res://addons/assets/frames/9.png" id="10_37qom"]
+[ext_resource type="Texture2D" uid="uid://uukyrpfj58af" path="res://addons/assets/frames/10.png" id="11_a7uje"]
+[ext_resource type="Texture2D" uid="uid://6h46ti8e82rb" path="res://addons/assets/frames/11.png" id="12_8c457"]
+[ext_resource type="Texture2D" uid="uid://cyq7b43kgnqdu" path="res://addons/assets/frames/12.png" id="13_3opy0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tx5wa"]
 bg_color = Color(0.24305055, 0.24301529, 0.27843666, 1)
@@ -204,8 +204,15 @@ theme_override_font_sizes/font_size = 30
 text = "Use the 1234 keys to play!"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control"]
+clip_children = 2
 position = Vector2(228.5, 355.00003)
 scale = Vector2(0.8125, 0.8125)
 sprite_frames = SubResource("SpriteFrames_tx5wa")
 autoplay = "default"
 frame_progress = 0.5237189
+
+[node name="ColorRect" type="ColorRect" parent="Control/AnimatedSprite2D"]
+offset_left = -261.53845
+offset_top = -289.23083
+offset_right = 225.84616
+offset_bottom = 260.9231
